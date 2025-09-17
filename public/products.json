@@ -1,0 +1,595 @@
+
+  [
+  {
+    "id": 55,
+    "category": "seeds",
+    "name": "Lotus Seeds",
+    "price": 120,
+    "originalPrice": 180,
+    "discount": 33,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/1_3738a277-41bd-442a-8799-476b0a77afcc.jpg?v=1740402687&width=1780"
+  },
+  {
+    "id": 56,
+    "category": "seeds",
+    "name": "Spinach Seeds (Palak)",
+    "price": 79,
+    "originalPrice": 100,
+    "discount": 20,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/1_4aa7548e-a1c1-449f-aeba-0909190cbf72.jpg?v=1726306555&width=1780"
+  },
+  {
+    "id": 57,
+    "category": "seeds",
+    "name": "Cherry Tomato Seeds",
+    "price": 119,
+    "originalPrice": 200,
+    "discount": 30,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/1_da838bcc-3ebd-4b34-9521-6ba09f500f87.jpg?v=1726301294&width=1780"
+  },
+  {
+    "id": 58,
+    "category": "seeds",
+    "name": "Portulaca Mix Seeds",
+    "price": 99,
+    "originalPrice": 150,
+    "discount": 12,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/2_851dc2a0-8d41-4530-9a23-3b29de5cd935.jpg?v=1726307769&width=535"
+  },
+  {
+    "id": 59,
+    "category": "seeds",
+    "name": "Green Chilli Seeds",
+    "price": 95,
+    "originalPrice": 200,
+    "discount": 7,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/1_75e7df66-2ea1-4158-a86e-de8a36d461cb.jpg?v=1726303173&width=1780"
+  },
+  {
+    "id": 60,
+    "category": "seeds",
+    "name": "Doob Grass Seeds (Carpet Lawn)",
+    "price": 1107,
+    "originalPrice": 2000,
+    "discount": 15,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/DoobGrassSeeds_CarpetLawn_-100g.jpg?v=1687337982&width=1780"
+  },
+  {
+    "id": 61,
+    "category": "seeds",
+    "name": "Chrysanthemum Mix Seeds",
+    "price": 165,
+    "originalPrice": 300,
+    "discount": 33,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/1_fa99b46b-c80f-4c2d-b815-50d1a5478c60.jpg?v=1726301422&width=1780"
+  },
+  {
+    "id": 62,
+    "category": "seeds",
+    "name": "Coriander Seeds",
+    "price": 400,
+    "originalPrice": 2990,
+    "discount": 30,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/1_99d944f7-ef76-4676-9d23-570eddfa217c.jpg?v=1726303259&width=1780"
+  },
+  {
+    "id": 63,
+    "category": "seeds",
+    "name": "Italian Basil Seeds",
+    "price": 110,
+    "originalPrice": 200,
+    "discount": 10,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/1_99d944f7-ef76-4676-9d23-570eddfa217c.jpg?v=1726303259&width=1780"
+  },
+  {
+  "id": 64,
+  "category": "seeds",
+  "name": "Tulsi Seeds (Holy Basil)",
+  "price": 600,
+  "originalPrice": 1000,
+  "discount": 40,
+  "rating": 8,
+  "imageUrl": "https://www.ugaoo.com/cdn/shop/files/2_8422a1c4-19dc-4355-8faa-035367bda194.jpg?v=1726301873&width=535"
+},
+  {
+    "id": 1,
+    "category": "Plants",
+    "name": "Dracena Lemon Line Plant - Large",
+    "price": "1,249",
+    "originalPrice": 1949,
+    "discount": 36,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/1_9b10f598-8447-4542-a75f-965b310722a4.jpg?v=1754994519&width=1000"
+  },
+  {
+    "id": 2,
+    "category": "Plants",
+    "name": "Dieffenbachia Tropic Snow Plant - Large",
+    "price": 999,
+    "originalPrice": 1499,
+    "discount": 33,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/1_47ab3eb6-53ef-474b-ad9a-440328d92722.jpg?v=1754994038&width=1000"
+  },
+  {
+    "id": 3,
+    "category": "Plants",
+    "name": "Aglaonema Manila Beauty - Large",
+    "price": 999,
+    "originalPrice": 1499,
+    "discount": 33,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/1_17cfeadf-4bb4-4662-b7e8-ea17b6823b55.jpg?v=1754993493&width=1000"
+  },
+     {
+    "id": 4,
+    "category": "Plants",
+    "name": "Aglaonema Evergreen Plant - Large",
+    "price": 999,
+    "originalPrice": 1499,
+    "discount": 33,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/1_e6c4fc0f-cec4-4556-9e69-9ef99f3363ea.jpg?v=1754993277&width=1000"
+  },
+    {
+    "id": 5,
+    "category": "Plants",
+    "name": "Monstera Deliciosa Plant",
+    "price": 1849,
+    "originalPrice": 1499,
+    "discount": 33,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/2_430a864d-f4ed-46d0-b5e6-ff0d55c422db.jpg?v=1706608270&width=1000"
+  },  
+  {
+    "id": 6,
+    "category": "Plants",
+    "name": "Peace Lily Plant",
+    "price": 299,
+    "originalPrice": 399,
+    "discount": 25,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/products/GroPot.jpg?v=1754818057&width=1000"
+  },  
+  {
+    "id": 7,
+    "category": "Plants",
+    "name": "Brazilian Wood Plant",
+    "price": 499,
+    "originalPrice": 1999,
+    "discount": 25,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/1_4015fc64-40d2-4e59-8cc3-cc64ac1882a2.jpg?v=1753773607&width=1000"
+  }, 
+   {
+    "id": 8,
+    "category": "Plants",
+    "name": "Areca Palm Plant XL",
+    "price": 2749,
+    "originalPrice": 2999,
+    "discount": 8,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/1_65df4ea5-2702-4a23-b434-7dad643b4e03.jpg?v=1744815220&width=1000"
+  }, 
+   {
+    "id": 9,
+    "category": "Plants",
+    "name": "Jade Plant Mini",
+    "price": 279,
+    "originalPrice": 299,
+    "discount": 7,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/products/GroPot_87e3e981-500e-4df2-bff3-d618431f96c9.jpg?v=1754654867&width=1000"
+  },  
+  {
+    "id": 10,
+    "category": "Plants",
+    "name": "Anthurium Red Plant",
+    "price": 799,
+    "originalPrice": 999,
+    "discount": 20,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/1_10d56b76-a3c1-4cd0-b942-3779000dae13.jpg?v=1755014852&width=1000"
+  },  
+  {
+    "id": 11,
+    "category": "Plants",
+    "name": "Bamboo Palm Plant",
+    "price": 299,
+    "originalPrice": 499,
+    "discount": 25,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/products/GroPot_cff1f8cf-e233-4cbf-9cfa-8ef815e851dd.jpg?v=1754570617&width=1000"
+  }, 
+   {
+    "id": 12,
+    "category": "Plants",
+    "name": "Ficus Bonsai Plant",
+    "price": 949,
+    "originalPrice": 1249,
+    "discount": 21,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/1_abe4adfb-c2da-4153-8a41-4b224ff4243b.jpg?v=1723198961&width=1000"
+  },
+    {
+    "id": 13,
+    "category": "Plants",
+    "name": "Philodendron Melinonii Green - Large",
+    "price": 2499,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/AImage_9.jpg?v=1694515170&width=1000"
+  }, 
+   {
+    "id": 14,
+    "category": "Plants",
+    "name": "Snake Plant - Golden Hahnii",
+    "price": 299,
+    "originalPrice": 399,
+    "discount": 21,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/products/GroPot_fcd6dfe3-ca69-44c6-b625-de6e1252484b.jpg?v=1754392099&width=1000"
+  },  
+  {
+    "id": 15,
+    "category": "Plants",
+    "name": "ZZ Plant - XL",
+    "price": 2499,
+    "originalPrice": 2999,
+    "discount": 17,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/1_af764eda-b091-4320-953d-e4de57387c54.jpg?v=1741698812&width=1000"
+  }, 
+   {
+    "id": 16,
+    "category": "Plants",
+    "name": "Money Plant Golden",
+    "price": 279,
+    "originalPrice": 299,
+    "discount": 7,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/products/GroPot_1cd9e614-4bc8-4c54-94a9-d8d30df5fc27.jpg?v=1755064844&width=1000"
+  },
+  {
+    "id": 17,
+    "category": "flower",
+    "name": "Lotus Seeds",
+    "price": 199,
+    "originalPrice": 399,
+    "discount": 50,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/1_3738a277-41bd-442a-8799-476b0a77afcc.jpg?v=1740402687&width=1000"
+  },
+  {
+    "id": 18,
+    "category": "flower",
+    "name": "Chrysanthemum Mix Seeds",
+    "price": 99,
+    "originalPrice": 155,
+    "discount": 36,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/1_fa99b46b-c80f-4c2d-b815-50d1a5478c60.jpg?v=1726301422&width=1000"
+  },
+  {
+    "id": 19,
+    "category": "flower",
+    "name": "Petunia Mix Seeds",
+    "price": 99,
+    "originalPrice": 155,
+    "discount": 36,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/1_939e46ed-e284-48f9-9b42-4c4628b44810.jpg?v=1726308020&width=1000"
+  }
+  ,{
+    "id": 20,
+    "category": "flower",
+    "name": "Portulaca Mix Seeds",
+    "price": 99,
+    "originalPrice": 155,
+    "discount": 36,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/1_7d834e6e-73ea-4150-8235-2d728bcc1846.jpg?v=1726307771&width=1000"
+  },
+  {
+    "id": 21,
+    "category": "flower",
+    "name": "Cosmos Mix Seeds",
+    "price": 99,
+    "originalPrice": 155,
+    "discount": 36,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/1_d556469c-79be-4bae-83fc-b9532bab8a2a.jpg?v=1726301866&width=1000"
+  },
+  {
+    "id": 22,
+    "category": "flower",
+    "name": "Zinnia Lilliput Mix Seeds",
+    "price": 99,
+    "originalPrice": 155,
+    "discount": 36,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/products/GroPot_1cd9e614-4bc8-4c54-94a9-d8d30df5fc27.jpg?v=1755064844&width=1000"
+  },
+  {
+    "id": 23,
+    "category": "flower",
+    "name": "Dianthus Mix Seeds",
+    "price": 99,
+    "originalPrice": 155,
+    "discount": 36,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/Dianthus_Mix_Seeds.jpg?v=1749290175&width=1000"
+  },
+  {
+    "id": 24,
+    "category": "flower",
+    "name": "Sunflower Oil Seeds",
+    "price": 255,
+    "originalPrice": 355,
+    "discount": 15,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/1_dd0686fe-e470-4894-97c2-97e885c7c23b.jpg?v=1726306717&width=1000"
+  },
+  {
+    "id": 25,
+    "category": "flower",
+    "name": "Gypsophila Seeds",
+    "price": 99,
+    "originalPrice": 155,
+    "discount": 36,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/Gypsophila_100_GM.jpg?v=1749289793&width=1000"
+  },
+  {
+    "id": 26,
+    "category": "flower",
+    "name": "Gaillardia Seeds",
+    "price": 99,
+    "originalPrice": 155,
+    "discount": 36,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/03.GallardiaSeeds.jpg?v=1687331310&width=1000"
+  },
+  {
+    "id": 27,
+    "category": "flower",
+    "name": "Balsam Mix Seeds",
+    "price": 99,
+    "originalPrice": 155,
+    "discount": 36,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/products/1-5-gm-balsam-mix-seeds-31901942841476.jpg?v=1675570680&width=1000"
+  },
+  {
+    "id": 28,
+    "category": "flower",
+    "name": "Mesembryanthemum Mix Seeds",
+    "price": 99,
+    "originalPrice": 155,
+    "discount": 36,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/Mesembryanthemum_Mix_Seeds_100.jpg?v=1749290956&width=1000"
+  },
+  {
+    "id": 29,
+    "category": "flower",
+    "name": "Star Phlox Mix Seeds",
+    "price": 99,
+    "originalPrice": 155,
+    "discount": 36,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/StartPhloxMockup.jpg?v=1687330055&width=1000"
+  },
+  {
+    "id": 30,
+    "category": "flower",
+    "name": "Alyssum Seeds",
+    "price": 99,
+    "originalPrice": 155,
+    "discount": 36,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/Alyssum_100_GM.jpg?v=1749289391&width=1000"
+  },
+  {
+    "id": 31,
+    "category": "flower",
+    "name": "Ipomoea Morning Glory Seeds",
+    "price": 99,
+    "originalPrice": 155,
+    "discount": 36,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/Ipomoea_seeds.jpg?v=1737438919&width=1000"
+  },
+  {
+    "id": 32,
+    "category": "flower",
+    "name": "Celosia Cristata Seeds",
+    "price": 99,
+    "originalPrice": 155,
+    "discount": 36,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/01.CelosiaCristata.jpg?v=1687331135&width=1000"
+  },
+  {
+    "id": 33,
+    "category": "flower",
+    "name": "Nasturtium Mix Seeds",
+    "price": 99,
+    "originalPrice": 155,
+    "discount": 36,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/02.NasturtiumMix.jpg?v=1687331134&width=1000"
+  },
+    {
+    "id": 34,
+    "category": "vegetable",
+    "name": "Cherry Tomato Seeds",
+    "price": 119,
+    "originalPrice": 175,
+    "discount": 30,
+    "imageUrl": ["https://www.ugaoo.com/cdn/shop/files/1_da838bcc-3ebd-4b34-9521-6ba09f500f87.jpg?v=1726301294&width=1000","https://www.ugaoo.com/cdn/shop/files/2_a4b7eb80-5b5d-47cf-b83a-bd99dbac7e0e.jpg?v=1726301293&width=1000",
+    "https://www.ugaoo.com/cdn/shop/files/3_0d07957b-567b-4d49-af4f-83a58772bd11.jpg?v=1726301292&width=1000","https://www.ugaoo.com/cdn/shop/files/4_633bcb96-0281-4ace-85b2-212bd660032c.jpg?v=1726301290&width=1000"],
+    "rating":4.5,
+    "stock":50
+
+  },
+  {
+    "_id": "66",
+    "category": "vegetable",
+    "name": "Heirloom Tomato Seeds",
+    "price": 350,
+    "originalPrice": 400,
+    "stock": 15,
+    "rating": 4.8,
+    "reviews": 120,
+    "description": "Grow your own juicy, flavorful heirloom tomatoes...",
+    "benefits": ["Rich in antioxidants", "Great for salads and cooking", "High germination rate"],
+    "ingredients": ["100% Organic Tomato Seeds"],
+    "usage": "Sow seeds indoors 6-8 weeks before last frost...",
+    "images": [
+      "https://www.ugaoo.com/cdn/shop/files/1_da838bcc-3ebd-4b34-9521-6ba09f500f87.jpg?v=1726301294&width=1000",
+      "https://www.ugaoo.com/cdn/shop/files/3_0d07957b-567b-4d49-af4f-83a58772bd11.jpg?v=1726301292&width=1000"
+    ],
+    "related": [
+      { "_id": "33", "name": "Cherry Tomato Seeds",  "category": "vegetable","price": 150, "originalPrice": 180, "rating": 4.5, "reviews": 85, "discount": 30,"imageUrl": ["https://www.ugaoo.com/cdn/shop/files/02.NasturtiumMix.jpg?v=1687331134&width=1000"] },
+      { "_id": "33", "name": "Cherry Tomato Seeds",  "category": "vegetable","price": 150, "originalPrice": 180, "rating": 4.5, "reviews": 85, "discount": 30,"imageUrl": ["https://www.ugaoo.com/cdn/shop/files/02.NasturtiumMix.jpg?v=1687331134&width=1000"] }
+    ]
+  },
+{
+    "id": 35,
+    "category": "vegetable",
+    "name": "Spinach Seeds (Palak)",
+    "price": 99,
+    "originalPrice": 145,
+    "discount": 36,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/1_4aa7548e-a1c1-449f-aeba-0909190cbf72.jpg?v=1726306555&width=1000"
+  } , {
+    "id": 36,
+    "category": "vegetable",
+    "name": "Broccoli Seeds",
+    "price": 119,
+    "originalPrice": 175,
+    "discount": 36,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/1_e74b9d94-a8a4-4df2-beb4-fef2c37863ef.jpg?v=1726300938&width=1000"
+  } ,
+   {
+    "id": 37,
+    "category": "vegetable",
+    "name": "Coriander Seeds",
+    "price": 99,
+    "originalPrice": 145,
+    "discount": 36,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/1_5d5693a6-bc3a-40a9-8f55-533ecde46d39.jpg?v=1726301572&width=1000"
+  },
+    {
+    "id": 38,
+    "category": "vegetable",
+    "name": "Red Capsicum Seeds",
+    "price": 119,
+    "originalPrice": 175,
+    "discount": 30,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/1_db5201a7-2f8e-43ac-8f27-37bc7e83c382.jpg?v=1726308494&width=1000"
+  }, 
+  {
+    "id": 39,
+    "category": "vegetable",
+    "name": "Okra Seeds (Lady Finger)",
+    "price": 99,
+    "originalPrice": 145,
+    "discount": 36,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/1_9385a42e-a90c-4f23-ae96-675cd9533a61.jpg?v=1726308654&width=1000"
+  } , {
+    "id": 40,
+    "category": "vegetable",
+    "name": "Green Chilli Seeds",
+    "price": 99,
+    "originalPrice": 145,
+    "discount": 36,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/1_75e7df66-2ea1-4158-a86e-de8a36d461cb.jpg?v=1726303173&width=1000"
+  },  
+  {
+    "id": 41,
+    "category": "vegetable",
+    "name": "Beetroot Seeds",
+    "price": 99,
+    "originalPrice": 145,
+    "discount": 36,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/1_ac56c24d-c708-4366-b451-f65864972ae4.jpg?v=1726300910&width=1000"
+  } , {
+    "id": 42,
+    "category": "vegetable",
+    "name": "Green Cucumber Seeds (Long)",
+    "price": 99,
+    "originalPrice": 145,
+    "discount": 36,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/1_2c0be956-49ae-47e8-bed8-f082bcb92821.jpg?v=1726303170&width=1000"
+  } ,
+   {
+    "id": 43,
+    "category": "vegetable",
+    "name": "Red Amaranthus Seeds (Red Math)",
+    "price": 99,
+    "originalPrice": 155,
+    "discount": 36,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/1_fd47ba7c-337c-432c-a499-2d440b38e733.jpg?v=1726306010&width=1000"
+  },
+    {
+    "id": 44,
+    "category": "vegetable",
+    "name": "Fenugreek Seeds (Methi)",
+    "price": 99,
+    "originalPrice": 155,
+    "discount": 36,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/1_9d6d391a-d22d-417a-a885-39aa9b2ff967.jpg?v=1726302903&width=1000"
+  },
+   {
+    "id": 45,
+    "category": "herb",
+    "name": "Italian Basil Seeds",
+    "price": 119,
+    "originalPrice": 175,
+    "discount": 32,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/1_99d944f7-ef76-4676-9d23-570eddfa217c.jpg?v=1726303259&width=1000"
+  },
+   {
+    "id": 46,
+    "category": "herb",
+    "name": "Tulsi Seeds (Holy Basil)",
+    "price": 99,
+    "originalPrice": 145,
+    "discount": 30,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/1_4e46ccf2-dd64-4d4f-832a-f76fbd5ff36e.jpg?v=1726307458&width=1000"
+  },
+  {
+    "id": 47,
+    "category": "herb",
+    "name": "Parsley Seeds",
+    "price": 119,
+    "originalPrice": 175,
+    "discount": 32,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/1_66ad2812-060f-43e0-954d-2b524f023cab.jpg?v=1726305310&width=1000"
+  },{
+    "id": 48,
+    "category": "herb",
+    "name": "Arugula Seeds (Rocket Leaves)",
+    "price": 119,
+    "originalPrice": 175,
+    "discount": 32,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/1_2709b505-1a77-4d1c-9094-cc74def4fb02.jpg?v=1726300340&width=1000"
+  },{
+    "id": 49,
+    "category": "herb",
+    "name": "Oregano Seeds",
+    "price": 119,
+    "originalPrice": 175,
+    "discount": 32,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/1_50eeefdf-7393-4856-9bef-a4e64c08afe1.jpg?v=1726308533&width=1000"
+  },{
+    "id": 50,
+    "category": "herb",
+    "name": "Thai Basil (1000 Seeds)",
+    "price": 119,
+    "originalPrice": 175,
+    "discount": 32,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/1_918f1d00-bd91-4973-8755-ad29ed953305.jpg?v=1726308003&width=1000"
+  },{
+    "id": 51,
+    "category": "herb",
+    "name": "Thyme Seeds",
+    "price": 119,
+    "originalPrice": 175,
+    "discount": 32,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/1_837a8ab2-cb4e-4a32-93bb-cae03529253f.jpg?v=1726307096&width=1000"
+  },{
+    "id": 52,
+    "category": "herb",
+    "name": "Chives Seeds",
+    "price": 119,
+    "originalPrice": 175,
+    "discount": 32,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/1_c5f5d026-35f3-42e8-9c00-4695f03fdf69.jpg?v=1726301430&width=1000"
+  },{
+    "id": 53,
+    "category": "herb",
+    "name": "Purple Basil Seeds",
+    "price": 119,
+    "originalPrice": 175,
+    "discount": 32,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/1_bc126b4f-8b26-4e56-853c-bb949a86547a.jpg?v=1726306122&width=1000"
+  },{
+    "id": 54,
+    "category": "herb",
+    "name": "Tarragon Seeds",
+    "price": 119,
+    "originalPrice": 175,
+    "discount": 32,
+    "imageUrl": "https://www.ugaoo.com/cdn/shop/files/TarragonSeeds.jpg?v=1686289536&width=1000"
+  }
+  
+]
